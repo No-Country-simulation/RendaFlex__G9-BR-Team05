@@ -201,7 +201,7 @@ All three operations are implemented and validated through the integrated produc
 ## Team
 
 - **Deane Carvalho** — Data
-- **Junior Ribeiro** — Data
+- **Gelson Ribeiro** — Data
 - **Millena Belo** — Backend
 - **Paulo Emilio** — Full Stack
 - **Raul Oliveira** — Backend
